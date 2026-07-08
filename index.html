@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>千层迷宫</title>
+    <link rel="stylesheet" href="./styles.css?v=20260708" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hud">
+        <div class="brand" aria-label="千层迷宫">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <strong>千层迷宫</strong>
+            <span id="levelLabel">第 1 / 1000 关</span>
+          </div>
+        </div>
+
+        <div class="stats" aria-live="polite">
+          <span><b id="sizeLabel">20x20</b><small>地图</small></span>
+          <span><b id="difficultyLabel">1.00</b><small>难度</small></span>
+          <span><b id="stepsLabel">0</b><small>步数</small></span>
+          <span><b id="deathsLabel">0</b><small>触碰</small></span>
+        </div>
+
+        <div class="actions">
+          <button id="restartBtn" class="icon-button" type="button" title="重开本关" aria-label="重开本关">
+            <span aria-hidden="true">↻</span>
+          </button>
+          <button id="newGameBtn" class="icon-button" type="button" title="从第一关开始" aria-label="从第一关开始">
+            <span aria-hidden="true">⟲</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="playfield">
+        <canvas id="gameCanvas" aria-label="迷宫游戏画布"></canvas>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        <div class="pad" aria-label="移动控制">
+          <button class="pad-button pad-up" type="button" data-dir="up" aria-label="上移">▲</button>
+          <button class="pad-button pad-left" type="button" data-dir="left" aria-label="左移">◀</button>
+          <button class="pad-button pad-right" type="button" data-dir="right" aria-label="右移">▶</button>
+          <button class="pad-button pad-down" type="button" data-dir="down" aria-label="下移">▼</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="./game.js?v=20260708" defer></script>
+  </body>
+</html>
